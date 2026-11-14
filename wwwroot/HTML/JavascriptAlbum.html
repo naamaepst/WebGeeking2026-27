@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>The Beatles</title>
+    <script type="text/javascript">
+        var albumSize = 4;
+        var counter = 1;
+
+        function nextImage() {
+            if (counter < albumSize) {
+                counter++;
+            } else {
+                counter = 1;
+            }
+
+            document.getElementById("album").src = "../images/music" + counter + ".jpg";
+        }
+
+        function prevImage() {
+            if (counter > 1) {
+                counter--;
+            } else {
+                counter = albumSize;
+            }
+
+            document.getElementById("album").src = "../images/music" + counter + ".jpg";
+        }
+    </script>
+</head>
+<body>
+    <div align="center">
+        <h1>Javascript Album</h1>
+        <br />
+        <a href="javascript:prevImage()">Prev</a> |
+        <a href="javascript:nextImage()">Next</a>
+        <br />
+        <br />
+        <img id="album" src="../images/music1.jpg" alt="First image" height="300" />
+    </div>
+</body>
+</html>
