@@ -1,211 +1,175 @@
-﻿﻿
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html>
 <head>
     <meta charset="utf-8" />
-    <title>Registration</title>
-    <style>
-        html, body {
-            height: 100%;
-            margin: 0;
-            padding: 0;
-        }
-    </style>
+    <title>SignUpPage</title>
+    <script src="js/validation.js"></script>
 </head>
 <body>
-
-    <table border="1" style="width:100%" cellpadding="12">
-        <tr height="15">
-            <td colspan="8"></td>
-        </tr>
-        <tr align="center" height="40">
-            <td width="5%"></td>
-            <td width="35%">LOGO</td>
-            <td width="10%">צור<br>קשר</td>
-            <td width="10%">תקנון</td>
-            <td width="10%">אודות</td>
-            <td width="10%">על<br>הפרויקט</td>
-            <td width="15%"></td>
-            <td width="5%"></td>
-        </tr>
-        <tr height="60">
-            <td bgcolor="lightblue" colspan="8" width="100%" align="center">
-                <font color="green" size="5"><b>דף הרשמה</b></font>
-            </td>
-        </tr>
-    </table>
-
-    <br>
-
-    <table border="1" style="width:100%; height:calc(100% - 160px);" cellpadding="10">
+    <table border="1" style="width:70%; margin:auto" cellpadding="15">
         <tr>
-            <td width="15%" style="border:none;"></td>
-
-            <td width="35%" valign="top">
-                <table border="0" width="100%" cellpadding="0" cellspacing="10">
-                    <tr>
-                        <td>
-                            <table border="1" width="100%" cellpadding="8" style="border-collapse:collapse;">
-                                <tr>
-                                    <td width="8%"></td>
-                                    <td align="right">
-                                        <input type="text" placeholder="טלפון נייד" style="width:55%; text-align:right;">
-                                        <select><option>052</option><option>050</option><option>054</option></select>
-                                    </td>
-                                    <td width="25%" align="left"><b>:טלפון</b></td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <table border="1" width="100%" cellpadding="8" style="border-collapse:collapse;">
-                                <tr>
-                                    <td width="8%"></td>
-                                    <td align="right">
-                                        <select><option>2025</option></select>
-                                        <select><option>10</option></select>
-                                        <select><option>16</option></select>
-                                    </td>
-                                    <td width="25%" align="left"><b>:תאריך לידה</b></td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <table border="1" width="100%" cellpadding="8" style="border-collapse:collapse;">
-                                <tr>
-                                    <td width="8%"></td>
-                                    <td align="center">
-                                        <table border="1" cellpadding="2" style="border-collapse:collapse; display:inline-table;">
-                                            <tr>
-                                                <td>זכר <input type="radio" name="g"></td>
-                                                <td>נקבה <input type="radio" name="g"></td>
-                                            </tr>
-                                        </table>
-                                    </td>
-                                    <td width="25%" align="left"><b>:מגדר</b></td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <table border="1" width="100%" cellpadding="8" style="border-collapse:collapse;">
-                                <tr>
-                                    <td width="8%"></td>
-                                    <td align="right">
-                                        <input type="checkbox"> נא לעיין בתקנון ולאשר את <font color="blue"><u>תנאי שימוש</u></font> באתר
-                                    </td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <table border="1" width="100%" cellpadding="8" style="border-collapse:collapse;">
-                                <tr>
-                                    <td width="8%"></td>
-                                    <td align="center" style="padding:4px;">
-                                        <input type="submit" value="Submit" style="background-color:#4CAF50; color:white; width:100%; padding:10px; font-size:16px; border:none; cursor:pointer; font-weight:bold;">
-                                    </td>
-                                    <td width="25%"></td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <table border="1" width="100%" style="border-collapse:collapse;">
-                                <tr height="80">
-                                    <td width="8%"></td>
-                                    <td></td>
-                                    <td width="25%"></td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-                </table>
-            </td>
-
-            <td width="35%" valign="top">
-                <table border="0" width="100%" cellpadding="0" cellspacing="10">
-                    <tr>
-                        <td>
-                            <table border="1" width="100%" cellpadding="8" style="border-collapse:collapse;">
-                                <tr>
-                                    <td width="8%"></td>
-                                    <td align="right"><input type="text" placeholder="שם פרטי" style="width:95%; text-align:right;"></td>
-                                    <td width="25%" align="left"><b>:שם פרטי</b></td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <table border="1" width="100%" cellpadding="8" style="border-collapse:collapse;">
-                                <tr>
-                                    <td width="8%"></td>
-                                    <td align="right"><input type="text" placeholder="שם משפחה" style="width:95%; text-align:right;"></td>
-                                    <td width="25%" align="left"><b>:שם משפחה</b></td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <table border="1" width="100%" cellpadding="8" style="border-collapse:collapse;">
-                                <tr>
-                                    <td width="8%"></td>
-                                    <td align="right"><input type="email" placeholder="Email" style="width:95%; text-align:left;"></td>
-                                    <td width="25%" align="left"><b>:Email</b></td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <table border="1" width="100%" cellpadding="8" style="border-collapse:collapse;">
-                                <tr>
-                                    <td width="8%"></td>
-                                    <td align="right">
-                                        <input type="password" placeholder="סיסמה" style="width:95%; text-align:right;"><br>
-                                        <input type="checkbox"> Show Password
-                                    </td>
-                                    <td width="25%" align="left"><b>:סיסמה</b></td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <table border="1" width="100%" cellpadding="8" style="border-collapse:collapse;">
-                                <tr>
-                                    <td width="8%"></td>
-                                    <td align="right"><input type="password" placeholder="אימות סיסמה" style="width:95%; text-align:right;"></td>
-                                    <td width="25%" align="left"><b>:אימות סיסמה</b></td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <table border="1" width="100%" style="border-collapse:collapse;">
-                                <tr height="80">
-                                    <td width="8%"></td>
-                                    <td></td>
-                                    <td width="25%"></td>
-                                </tr>
-                            </table>
-                        </td>
-                    </tr>
-                </table>
-            </td>
-
-            <td width="15%" style="border:none;"></td>
+            <td colspan="11"></td>
+        </tr>
+        <tr style="text-align:center">
+            <td style="width:25%"></td>
+            <td colspan="4" width="30%" style="text-align:left"><strong>LOGO</strong></td>
+            <td><strong>צור קשר</strong></td>
+            <td><strong>תקנון</strong></td>
+            <td><strong>אודות</strong></td>
+            <td><strong>על הפרוייקט</strong></td>
+            <td></td>
+            <td style="width:25%"></td>
+        </tr>
+        <tr>
+            <th colspan="11" style="height: 60px; font-size:25px; background-color: #F1F7FF; color:#5CAF49"><strong>דף הרשמה</strong></th>
         </tr>
     </table>
 
+    <form id="form1" action="MyTables.html" onsubmit="return validate();">
+        <table border="1" style="width:70%; margin:40px auto;" cellpadding="10" dir="rtl">
+            <tr>
+                <td width="2%"></td>
+                <td width="49%" valign="top">
+                    <table border="1" width="100%" cellpadding="10" dir="rtl">
+                        <tr height="70">
+                            <td width="15%"><strong>שם פרטי:</strong></td>
+                            <td width="80%">
+                                <input type="text" id="fName" name="fName" placeholder="שם פרטי" style="width:95%; height:35px;" required>
+                            </td>
+                            <td width="5%"></td>
+                        </tr>
+
+                        <tr height="70">
+                            <td><strong>שם משפחה:</strong></td>
+                            <td>
+                                <input type="text" id="lName" name="lName" placeholder="שם משפחה" style="width:95%; height:35px;" required>
+                            </td>
+                            <td></td>
+                        </tr>
+
+                        <tr height="70">
+                            <td><strong>Email:</strong></td>
+                            <td>
+                                <input type="email" id="uEmail" name="uEmail" placeholder="Email" style="width:95%; height:35px;" required>
+                            </td>
+                            <td></td>
+                        </tr>
+
+                        <tr height="70">
+                            <td><strong>סיסמא:</strong></td>
+                            <td>
+                                <input type="password" id="uPass" name="uPass" placeholder="סיסמא" style="width:95%; height:35px;" required>
+                                <div style="text-align:left; direction:ltr; margin-top:5px;">
+                                    <input type="checkbox" id="checkboxID" name="Show Password"
+                                           onclick="document.getElementById('uPass').type = this.checked ? 'text' : 'password';">
+                                    Show Password
+                                </div>
+                            </td>
+                            <td></td>
+                        </tr>
+
+                        <tr height="70">
+                            <td><strong>אימות סיסמא:</strong></td>
+                            <td>
+                                <input type="password" name="confirmPassword" placeholder="אימות סיסמא" style="width:95%; height:35px;" required>
+                            </td>
+                            <td></td>
+                        </tr>
+
+                        <tr height="20">
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td width="49%" valign="top">
+                    <table border="1" width="100%" cellpadding="10" dir="rtl">
+                        <tr height="70">
+                            <td width="25%"><strong>טלפון:</strong></td>
+                            <td width="68%">
+                                <div dir="ltr" style="text-align:right;">
+                                    <select name="prefix" style="height:35px;">
+                                        <option value="052">052</option>
+                                    </select>
+
+                                    <input type="tel" id="uMobile" name="uMobile" placeholder="טלפון נייד" maxlength="7" style="height:35px; width:60%; text-align:right;">
+                                </div>
+                            </td>
+                            <td width="7%"></td>
+                        </tr>
+
+                        <tr height="70">
+                            <td><strong>תאריך לידה:</strong></td>
+                            <td colspan="2">
+                                <div dir="ltr" style="text-align:right;">
+                                    <select id="day" name="day" style="height:35px;">
+                                        <option value="16">16</option>
+                                    </select>
+
+                                    <select id="month" name="month" style="height:35px;">
+                                        <option value="10">10</option>
+                                    </select>
+
+                                    <select id="year" name="year" style="height:35px;">
+                                        <option value="2025">2025</option>
+                                    </select>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr height="70">
+                            <td><strong>מגדר:</strong></td>
+                            <td>
+                                <table border="1" align="right" cellpadding="2" dir="rtl">
+                                    <tr>
+                                        <td>זכר</td>
+                                        <td><input type="radio" id="male" name="gender" value="male"></td>
+                                        <td></td>
+                                        <td>נקבה</td>
+                                        <td><input type="radio" id="female" name="gender" value="female"></td>
+                                    </tr>
+                                </table>
+                            </td>
+                            <td></td>
+                        </tr>
+
+                        <tr height="20">
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+
+                        <tr height="45">
+                            <td></td>
+                            <td dir="rtl">
+                                <label>
+                                    <input type="checkbox" id="termsID" name="terms" required>
+                                    נא לעיין בתקנון ולאשר את
+                                    <span style="color:blue; text-decoration:underline;">תנאי שימוש</span>
+                                    באתר
+                                </label>
+                            </td>
+                            <td></td>
+                        </tr>
+
+                        <tr height="20">
+                            <td colspan="2"></td>
+                            <td></td>
+                        </tr>
+
+                        <tr height="65">
+                            <td colspan="2">
+                                <input type="submit" id="submit" value="Submit"
+                                       style="width:100%; height:45px; background-color:#5CAF49; color:white; font-size:18px;">
+                            </td>
+                            <td></td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </form>
 </body>
 </html>
